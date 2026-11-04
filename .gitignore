@@ -1,0 +1,28 @@
+# Python and development environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local datasets, generated models, reports, and secrets
+data/raw/
+artifacts/
+reports/
+*.joblib
+*.pkl
+movie_recommendations.csv
+.env
+.env.*
+!.env.example

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "movie-recommendation"
+version = "1.0.0"
+description = "Explainable movie recommendations with K-means, genres, and tags"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Nguyen Hai Lam"}]
+dependencies = [
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<4",
+    "scipy>=1.12,<2",
+    "scikit-learn>=1.4,<2",
+    "joblib>=1.3,<2",
+]
+
+[project.optional-dependencies]
+wordnet = ["nltk>=3.9,<4"]
+experiments = ["matplotlib>=3.8,<4"]
+notebooks = ["jupyterlab>=4,<5", "matplotlib>=3.8,<4", "seaborn>=0.13,<1"]
+dev = ["ruff>=0.11,<1", "build>=1.2,<2"]
+
+[project.scripts]
+movie-rec = "movie_recommender.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

@@ -1,0 +1,278 @@
+{
+  "1": [
+    {
+      "movieId": 117646,
+      "score": 0.672020086,
+      "similarity": 0.8637962616,
+      "cluster_affinity": 0.2045454545,
+      "quality": 0.7502335475,
+      "popularity": 0.1195268332,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 2890,
+      "score": 0.6700404828,
+      "similarity": 0.8003481479,
+      "cluster_affinity": 0.2445887446,
+      "quality": 0.7396027956,
+      "popularity": 0.6602138687,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 4956,
+      "score": 0.6690048762,
+      "similarity": 0.829294477,
+      "cluster_affinity": 0.2045454545,
+      "quality": 0.8001556984,
+      "popularity": 0.2390536664,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 1527,
+      "score": 0.6681288113,
+      "similarity": 0.7276637003,
+      "cluster_affinity": 0.3863636364,
+      "quality": 0.74790701,
+      "popularity": 0.821192938,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 5657,
+      "score": 0.6664266219,
+      "similarity": 0.8390651306,
+      "cluster_affinity": 0.2445887446,
+      "quality": 0.7502335475,
+      "popularity": 0.1195268332,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 122904,
+      "score": 0.6646740002,
+      "similarity": 0.7276637003,
+      "cluster_affinity": 0.3863636364,
+      "quality": 0.763174284,
+      "popularity": 0.6910276183,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 152081,
+      "score": 0.6645251783,
+      "similarity": 0.7323897742,
+      "cluster_affinity": 0.3863636364,
+      "quality": 0.7714552626,
+      "popularity": 0.6029404546,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 112,
+      "score": 0.664471063,
+      "similarity": 0.749755907,
+      "cluster_affinity": 0.3863636364,
+      "quality": 0.7081823304,
+      "popularity": 0.6639224153,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 53125,
+      "score": 0.6637094307,
+      "similarity": 0.7526310444,
+      "cluster_affinity": 0.3863636364,
+      "quality": 0.688151427,
+      "popularity": 0.6971868719,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 164226,
+      "score": 0.6611268704,
+      "similarity": 0.7778747127,
+      "cluster_affinity": 0.3863636364,
+      "quality": 0.7502335475,
+      "popularity": 0.1195268332,
+      "reason": "liked-history"
+    }
+  ],
+  "2": [
+    {
+      "movieId": 2000,
+      "score": 0.6826525348,
+      "similarity": 0.8113868562,
+      "cluster_affinity": 0.2619047619,
+      "quality": 0.7333453101,
+      "popularity": 0.7467949899,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 145,
+      "score": 0.6756026155,
+      "similarity": 0.8406390654,
+      "cluster_affinity": 0.244047619,
+      "quality": 0.6518691517,
+      "popularity": 0.6813555075,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 8370,
+      "score": 0.6754379379,
+      "similarity": 0.8113868562,
+      "cluster_affinity": 0.2619047619,
+      "quality": 0.7733956127,
+      "popularity": 0.442301841,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 7007,
+      "score": 0.6701225499,
+      "similarity": 0.8406390654,
+      "cluster_affinity": 0.244047619,
+      "quality": 0.7000849264,
+      "popularity": 0.378891097,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 32460,
+      "score": 0.6696899072,
+      "similarity": 0.8113868562,
+      "cluster_affinity": 0.2619047619,
+      "quality": 0.7858477415,
+      "popularity": 0.2775327122,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 4085,
+      "score": 0.6681701877,
+      "similarity": 0.8113868562,
+      "cluster_affinity": 0.2619047619,
+      "quality": 0.6816517182,
+      "popularity": 0.6639224153,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 5628,
+      "score": 0.6666329836,
+      "similarity": 0.8406390654,
+      "cluster_affinity": 0.244047619,
+      "quality": 0.7001167738,
+      "popularity": 0.3089723817,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 5049,
+      "score": 0.6629391724,
+      "similarity": 0.8113868562,
+      "cluster_affinity": 0.2619047619,
+      "quality": 0.7143524422,
+      "popularity": 0.4284992149,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 2001,
+      "score": 0.6600251041,
+      "similarity": 0.8113868562,
+      "cluster_affinity": 0.2619047619,
+      "quality": 0.6400186838,
+      "popularity": 0.6675528814,
+      "reason": "liked-history"
+    },
+    {
+      "movieId": 26840,
+      "score": 0.6596667744,
+      "similarity": 0.8113868562,
+      "cluster_affinity": 0.2619047619,
+      "quality": 0.7752335475,
+      "popularity": 0.1195268332,
+      "reason": "liked-history"
+    }
+  ],
+  "99999": [
+    {
+      "movieId": 318,
+      "score": 0.9059748504,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.8840654193,
+      "popularity": 0.9936125746,
+      "reason": "popular-fallback"
+    },
+    {
+      "movieId": 296,
+      "score": 0.8680745869,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.8380675296,
+      "popularity": 0.9881028161,
+      "reason": "popular-fallback"
+    },
+    {
+      "movieId": 2959,
+      "score": 0.8678534672,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.8524929149,
+      "popularity": 0.9292956762,
+      "reason": "popular-fallback"
+    },
+    {
+      "movieId": 260,
+      "score": 0.8662932949,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.8444918669,
+      "popularity": 0.953499007,
+      "reason": "popular-fallback"
+    },
+    {
+      "movieId": 858,
+      "score": 0.8658119941,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.8553894061,
+      "popularity": 0.9075023461,
+      "reason": "popular-fallback"
+    },
+    {
+      "movieId": 356,
+      "score": 0.8653034559,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.8316293198,
+      "popularity": 1.0,
+      "reason": "popular-fallback"
+    },
+    {
+      "movieId": 2571,
+      "score": 0.8638212992,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.8370140007,
+      "popularity": 0.9710504931,
+      "reason": "popular-fallback"
+    },
+    {
+      "movieId": 527,
+      "score": 0.8606154793,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.8430535165,
+      "popularity": 0.9308633304,
+      "reason": "popular-fallback"
+    },
+    {
+      "movieId": 50,
+      "score": 0.8599129002,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.845415141,
+      "popularity": 0.9179039371,
+      "reason": "popular-fallback"
+    },
+    {
+      "movieId": 593,
+      "score": 0.8590169923,
+      "similarity": 0.0,
+      "cluster_affinity": 0.0,
+      "quality": 0.8308543766,
+      "popularity": 0.9716674554,
+      "reason": "popular-fallback"
+    }
+  ]
+}
