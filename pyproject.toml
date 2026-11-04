@@ -20,7 +20,7 @@ dependencies = [
 [project.optional-dependencies]
 wordnet = ["nltk>=3.9,<4"]
 experiments = ["matplotlib>=3.8,<4"]
-notebooks = ["jupyterlab>=4,<5", "matplotlib>=3.8,<4", "seaborn>=0.13,<1"]
+notebooks = ["jupyterlab>=4,<5", "matplotlib>=3.8,<4"]
 dev = ["ruff>=0.11,<1", "build>=1.2,<2"]
 
 [project.scripts]

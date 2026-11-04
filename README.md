@@ -1,7 +1,7 @@
 # Movie Recommendation
 
-An explainable movie recommender using **K-means, genres, and tags**, developed from
-[Nguyen Hai Lam's research notebook](notebooks/movie_recommendation.ipynb).
+An explainable movie recommender using **K-means, genres, and tags**, based on
+research by **Nguyen Hai Lam**, with an [end-to-end notebook](notebooks/movie_recommendation.ipynb).
 Includes a Python CLI, automated tests, and reproducible MovieLens results.
 
 ## Pipeline
@@ -69,6 +69,17 @@ The script downloads the official dataset, recreates the results, and saves the
 trained model. Omit `--download` when the CSVs are already available locally.
 Match the input hashes and dependency versions in `run.json` to reproduce the run.
 
+## Notebook
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -e ".[notebooks]"
+.\.venv\Scripts\python.exe -m jupyterlab notebooks/movie_recommendation.ipynb
+```
+
+Run all cells for data exploration, clustering, recommendations, and evaluation.
+It uses local MovieLens CSVs when available, otherwise synthetic demo data.
+Outputs are cleared in the committed notebook; generated charts and reports stay local.
+
 ## Data and usage
 
 Provide `movies.csv` (`movieId,title,genres`) and `ratings.csv`
@@ -88,7 +99,7 @@ Only load joblib artifacts you trust.
 
 ```text
 src/movie_recommender/    # Data, features, model, evaluation, CLI
-notebooks/               # Original research notebook
+notebooks/               # End-to-end analysis using the Python package
 scripts/                 # Demo generation and reproducible experiment
 data/sample/             # Synthetic fixtures
 results/movielens-small/ # Measured results and chart
